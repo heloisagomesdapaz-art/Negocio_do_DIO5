@@ -1,0 +1,19 @@
+{
+  "name": "podcast-manager",
+  "version": "0.1.0",
+  "description": "Plataforma simples para gerenciar podcasts (Node.js + TypeScript)",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts"
+  },
+  "keywords": ["podcast", "rss", "node", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.0.0"
+  }
+}
